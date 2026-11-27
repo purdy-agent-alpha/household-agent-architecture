@@ -14,6 +14,10 @@ changing.
 - **Not a security guarantee.** The supervisor and the approval points reduce what an agent can do on its own; they do
   not prove it safe. Design-level defences against prompt injection (see the prior art in the README) are stronger
   than oversight, and this setup does not claim them.
+- **Not built for agents it cannot trust.** The supervisor is kept apart from the agent by an operating-system user on
+  the same machine, not by a virtual machine. In the owner's words (November 2026), the architecture "can't handle
+  untrustable agents very well. Segmentation is handled by Linux user space (and we are discovering how weak that is)
+  instead of virtualization."
 - **Not advice for someone else's data.** It runs for one household, with the owner's consent for his own data and
   accounts. Running an agent over other people's data raises questions this does not answer.
 - **Not a measurement.** The figures in the text (tasks in the tracker and finished, workers cut off, days a channel was down) are counts
