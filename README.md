@@ -18,6 +18,11 @@ Companion to the article "How I run a household AI agent, and where it still has
   written down.
 - **What keeps it honest:** a supervisor, a mail broker and a budget sit outside the agent's reach.
 
+**As I put it in a letter (November 2026):** the architecture "can't handle untrustable agents very well.
+Segmentation is handled by Linux user space (and we are discovering how weak that is) instead of virtualization. It
+is showing potential in its ability to scale work while keeping it managed (more than a chat), and having its own
+identities helps it close the loop more completely on published products."
+
 ## The parts
 
 | Part | What it does |
